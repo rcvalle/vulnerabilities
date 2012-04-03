@@ -1,5 +1,7 @@
 # Vulnerabilities
 
+- [CVE-2012-0815](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2012-0815)  
+  The headerVerifyInfo function in lib/header.c in RPM before 4.9.1.3 allows remote attackers to cause a denial of service (crash) and possibly execute arbitrary code via a negative value in a region offset of a package header, which is not properly handled in a numeric range comparison.
 - [CVE-2012-0061](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2012-0061)  
   The headerLoad function in lib/header.c in RPM before 4.9.1.3 does not properly validate region tags, which allows user-assisted remote attackers to cause a denial of service (crash) and possibly execute arbitrary code via a large region size in a package header.
 - [CVE-2012-0060](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2012-0060)  
