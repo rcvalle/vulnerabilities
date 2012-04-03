@@ -1,5 +1,7 @@
 # Vulnerabilities
 
+- [CVE-2012-0061](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2012-0061)  
+  The headerLoad function in lib/header.c in RPM before 4.9.1.3 does not properly validate region tags, which allows user-assisted remote attackers to cause a denial of service (crash) and possibly execute arbitrary code via a large region size in a package header.
 - [CVE-2012-0060](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2012-0060)  
   RPM before 4.9.1.3 does not properly validate region tags, which allows remote attackers to cause a denial of service (crash) and possibly execute arbitrary code via an invalid region tag in a package header to the (1) headerLoad, (2) rpmReadSignature, or (3) headerVerify function.
 - [CVE-2010-0415](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2010-0415)  
