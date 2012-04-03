@@ -1,5 +1,7 @@
 # Vulnerabilities
 
+- [CVE-2012-0060](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2012-0060)  
+  RPM before 4.9.1.3 does not properly validate region tags, which allows remote attackers to cause a denial of service (crash) and possibly execute arbitrary code via an invalid region tag in a package header to the (1) headerLoad, (2) rpmReadSignature, or (3) headerVerify function.
 - [CVE-2010-0415](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2010-0415)  
   The do_pages_move function in mm/migrate.c in the Linux kernel before 2.6.33-rc7 does not validate node values, which allows local users to read arbitrary kernel memory locations, cause a denial of service (OOPS), and possibly have unspecified other impact by specifying a node that is not part of the kernel's node set.
 - [CVE-2009-2407](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2009-2407)  
