@@ -1,5 +1,7 @@
 # Vulnerabilities
 
+- [CVE-2013-2121](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2013-2121)  
+  Eval injection vulnerability in the create method in the Bookmarks controller in Foreman before 1.2.0-RC2 allows remote authenticated users with permissions to create bookmarks to execute arbitrary code via a controller name attribute.
 - [CVE-2013-2113](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2013-2113)  
   The create method in app/controllers/users_controller.rb in Foreman before 1.2.0-RC2 allows remote authenticated users with permissions to create or edit other users to gain privileges by (1) changing the admin flag or (2) assigning an arbitrary role.
 - [CVE-2012-0815](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2012-0815)  
