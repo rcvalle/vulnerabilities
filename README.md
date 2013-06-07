@@ -1,5 +1,7 @@
 # Vulnerabilities
 
+- [CVE-2013-2113](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2013-2113)  
+  The create method in app/controllers/users_controller.rb in Foreman before 1.2.0-RC2 allows remote authenticated users with permissions to create or edit other users to gain privileges by (1) changing the admin flag or (2) assigning an arbitrary role.
 - [CVE-2012-0815](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2012-0815)  
   The headerVerifyInfo function in lib/header.c in RPM before 4.9.1.3 allows remote attackers to cause a denial of service (crash) and possibly execute arbitrary code via a negative value in a region offset of a package header, which is not properly handled in a numeric range comparison.
 - [CVE-2012-0061](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2012-0061)  
