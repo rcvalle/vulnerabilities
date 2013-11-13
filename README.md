@@ -1,5 +1,7 @@
 # Vulnerabilities
 
+- [CVE-2013-2050](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2013-2050)  
+  SQL injection vulnerability in the miq_policy controller in Red Hat CloudForms 2.0 Management Engine (CFME) 5.1 and ManageIQ Enterprise Virtualization Manager 5.0 and earlier allows remote authenticated users to execute arbitrary SQL commands via the profile[] parameter in an explorer action.
 - [CVE-2013-2049](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2013-2049)  
   Red Hat CloudForms 2 Management Engine (CFME) allows remote attackers to conduct session tampering attacks by leveraging use of a static secret_token.rb secret.
 - [CVE-2013-2068](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2013-2068)  
