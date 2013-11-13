@@ -1,5 +1,7 @@
 # Vulnerabilities
 
+- [CVE-2013-2049](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2013-2049)  
+  Red Hat CloudForms 2 Management Engine (CFME) allows remote attackers to conduct session tampering attacks by leveraging use of a static secret_token.rb secret.
 - [CVE-2013-2068](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2013-2068)  
   Multiple directory traversal vulnerabilities in the AgentController in Red Hat CloudForms Management Engine 2.0 allow remote attackers to create and overwrite arbitrary files via a .. (dot dot) in the filename parameter to the (1) log, (2) upload, or (3) linuxpkgs method.
 - [CVE-2013-2121](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2013-2121)  
