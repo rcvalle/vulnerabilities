@@ -1,5 +1,7 @@
 # Vulnerabilities
 
+- [CVE-2013-2143](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2013-2143)  
+  The users controller in Katello 1.5.0-14 and earlier, and Red Hat Satellite, does not check authorization for the update_roles action, which allows remote authenticated users to gain privileges by setting a user account to an administrator account.
 - [CVE-2013-2050](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2013-2050)  
   SQL injection vulnerability in the miq_policy controller in Red Hat CloudForms 2.0 Management Engine (CFME) 5.1 and ManageIQ Enterprise Virtualization Manager 5.0 and earlier allows remote authenticated users to execute arbitrary SQL commands via the profile[] parameter in an explorer action.
 - [CVE-2013-2049](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2013-2049)  
